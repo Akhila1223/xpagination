@@ -1,38 +1,102 @@
-.App {
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8f8f8;
+}
+
+.container {
+  width: 95%;
+  margin: 30px auto;
+}
+
+h1 {
   text-align: center;
+  font-size: 28px;
+  margin-bottom: 25px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.table-container {
+  width: 100%;
+  overflow-x: auto;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  border-bottom: 2px solid #009879;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+thead {
+  background-color: #009879;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+th,
+td {
+  padding: 15px 20px;
+  text-align: left;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+th {
+  font-weight: bold;
+}
+
+tbody tr {
+  border-bottom: 1px solid #dddddd;
+}
+
+tbody tr:hover {
+  background-color: #f5f5f5;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.pagination button {
+  background-color: #009879;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 18px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.pagination button:hover {
+  background-color: #007f65;
+}
+
+.page-number {
+  background-color: #009879;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 5px;
+  font-size: 18px;
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 24px;
   }
-  to {
-    transform: rotate(360deg);
+
+  th,
+  td {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  table {
+    min-width: 550px;
   }
 }
